@@ -33,6 +33,7 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Search suggestions show songs, artists and albums as each arrives instead of waiting for the slowest, SoundCloud's from one quicker search across everything, and pressing Enter shows what they found at once while the full results load.
 - A song's page leaves out what its service does not say, such as its language or popularity, instead of listing it as not provided, keeps a song with few details in one card, and shows its place on its album where the service leaves the number out.
 - Clearing the search in a song list scrolls back to the song you picked.
+- Playing or queueing your liked songs from their pin starts at once from the songs your library already holds, instead of reading all of them from the service again.
 
 ### Fixed
 
